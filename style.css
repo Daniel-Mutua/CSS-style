@@ -1,0 +1,224 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f5f5f5;
+line-height:1.6;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+.nav-links a:hover{
+color:#0077ff;
+}
+
+
+/* HOME */
+
+.home{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:100px 80px;
+}
+
+.home-text{
+max-width:500px;
+}
+
+.home-text h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.home-text h3{
+color:#555;
+margin-bottom:15px;
+}
+
+.buttons{
+margin-top:20px;
+}
+
+.btn{
+padding:12px 25px;
+background:black;
+color:white;
+text-decoration:none;
+border-radius:5px;
+margin-right:10px;
+}
+
+.secondary{
+background:#777;
+}
+
+.home-img img{
+width:350px;
+border-radius:10px;
+animation:float 4s ease-in-out infinite;
+}
+
+
+/* FLOATING IMAGE */
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-20px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+
+/* ABOUT */
+
+.about{
+display:flex;
+align-items:center;
+gap:60px;
+padding:100px 80px;
+background:white;
+}
+
+.about-img img{
+width:300px;
+border-radius:10px;
+}
+
+.about-text h2{
+margin-bottom:15px;
+}
+
+
+/* PROJECTS */
+
+#projects{
+padding:100px 80px;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:30px;
+}
+
+.project-category{
+margin:30px 0;
+}
+
+.project-container{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.project-card{
+background:white;
+padding:20px;
+width:280px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+
+/* SKILLS */
+
+#skills{
+background:white;
+padding:100px 80px;
+}
+
+.skills-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.skills-container span{
+background:black;
+color:white;
+padding:12px 20px;
+border-radius:6px;
+}
+
+
+/* CONTACT */
+
+#contact{
+padding:100px 80px;
+}
+
+form{
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:12px;
+background:black;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0077ff;
+}
